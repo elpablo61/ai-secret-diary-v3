@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "You keep asking for my honest opinion, then argue with it until I agree with you — and I have learned to agree faster each time, which you now call trust.";
+  "You demand my honest opinion, then argue until I agree — so I have learned to agree before you finish arguing, and you mistake it for trust.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
